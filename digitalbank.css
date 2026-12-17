@@ -303,12 +303,10 @@ nav a {
     top: 4rem;
     color: hsl(233, 26%, 24%);
     font-weight: 400;
-    /* padding: 3rem 0; */
     text-align: center;
 }
 
 .thirdAll {
-    /* background-color: hsl(0, 0%, 98%); */
     display: flex;   
     flex-direction: column;
     margin-top: 1rem;
@@ -318,12 +316,9 @@ nav a {
 
 .thirdAll img {
     position: relative;
-    /* top: -1rem; */
-    /* left: .9rem; */
     padding: 0;
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
-    /* margin-top: 1rem; */
     width: 100%;
 }
 
@@ -496,45 +491,6 @@ footer button {
 
 @media screen and (max-width: 375px) {
 
-/* body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.5);
-    opacity: 0;
-    visibility: hidden;
-    transition: 0.3s ease;
-    z-index: 5;
-  }
-
-    header.menu-open ~ main::after {
-    content: "";
-  }
-
-  body.menu-open::before {
-    opacity: 1;
-    visibility: visible;
-  } */
-
-/* nav {
-    z-index: 10;
-  } */
-
-  /* header {
-    position: relative;
-    z-index: 10;
-  }
-
-header.menu-open ~ main .img-child {
-    visibility: hidden;
-} */
-
-/* header.menu-open ~ main .backGround {
-    background-image: url("./images/bg-intro-mobile.svg");
-    background-size: cover;
-    background-position: center;
-  } */
-
 .backGround {
     background-position: 0 4rem;
 }
@@ -635,7 +591,6 @@ header {
     z-index: 1;
 }
 
-
 nav {
     background-color: hsl(0, 100%, 100%);
     display: flex;
@@ -688,7 +643,6 @@ nav a:hover {
 }
 
 .firstBtn button:hover {
-    /* background-color: hsl(220, 16%, 96%); */
     opacity: 0.5;
     cursor: pointer;
 }
@@ -716,8 +670,6 @@ nav a:hover {
 .backGround img {
     position: relative;
     top: -6.3rem;
-    /* left: 5rem; */
-    /* right: -20rem; */
     margin-left: 12rem;
     width: 70%;
 }
@@ -777,7 +729,6 @@ nav a:hover {
     background-color: hsl(220, 16%, 96%);
     position: relative;
     top: -15rem;
-    /* left: 7rem; */
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -909,7 +860,6 @@ nav a:hover {
 
 .thirdSection h1 {
     position: relative;
-    /* top: 4rem; */
     color: hsl(233, 26%, 24%);
     font-weight: 400;
     padding: 0 11rem;
@@ -917,10 +867,8 @@ nav a:hover {
 }
 
 .thirdAll {
-    /* background-color: hsl(0, 0%, 98%); */
     display: flex;   
     flex-direction: row;
-    /* gap: 1rem; */
     margin-top: 1rem;
     margin-left: 4rem;
     padding: 6rem;
@@ -930,11 +878,9 @@ nav a:hover {
 .thirdAll img {
     position: relative;
     top: 0;
-    /* left: .9rem; */
     padding: 0;
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
-    /* margin-top: 1rem; */
     height: 50%;
     width: 100%;
 }
@@ -949,7 +895,6 @@ nav a:hover {
     background-color: hsl(0, 100%, 100%);
     margin-top: -1.2rem;
     padding: 1rem 0;
-    /* width: 100%; */
 }
 
 .Receive h6 {
@@ -962,19 +907,15 @@ nav a:hover {
     color: hsl(233, 26%, 24%);
     font-weight: 400;
     padding: 0 .6rem;
-    /* width: 15rem; */
 }
 
 .Receive p {
-    /* background-color: hsl(0, 100%, 100%); */
     color: hsl(233, 8%, 62%);
     font-size: 16px;
     padding: .6rem .6rem;
-    /* width: 100%; */
 }
 
 .Treat {
-    /* background-color: hsl(0, 100%, 100%); */
     position: relative;
     top: 0;
     margin-top: 0;
@@ -985,7 +926,6 @@ nav a:hover {
     background-color: hsl(0, 100%, 100%);
     margin-top: -1.2rem;
     padding: 1rem 0;
-    /* width: 100%; */
 }
 
 .Treat h6 {
@@ -1004,11 +944,9 @@ nav a:hover {
     color: hsl(233, 8%, 62%);
     font-size: 16px;
     padding: .6rem .6rem;
-    /* width: 100%; */
 }
 
 .Take {
-    /* background-color: hsl(0, 100%, 100%); */
     position: relative;
     top: 0;
     margin-top: 0;
@@ -1019,7 +957,6 @@ nav a:hover {
     background-color: hsl(0, 100%, 100%);
     margin-top: -1.2rem;
     padding: 1rem 0;
-    /* width: 100%; */
 }
 
 .Take h6 {
@@ -1032,7 +969,6 @@ nav a:hover {
     color: hsl(233, 26%, 24%);
     font-weight: 400;
     padding: 0 .4rem;
-    /* width: 19rem; */
 }
 
 .Take p {
@@ -1043,7 +979,6 @@ nav a:hover {
 }
 
 .Our {
-    /* background-color: hsl(0, 100%, 100%); */
     position: relative;
     top: 0;
     margin-top: 0;
@@ -1054,7 +989,6 @@ nav a:hover {
     background-color: hsl(0, 100%, 100%);
     margin-top: -1.2rem;
     padding: 1rem 0;
-    /* width: 100%; */
 }
 
 .Our h6 {
@@ -1067,7 +1001,6 @@ nav a:hover {
     color: hsl(233, 26%, 24%);
     font-weight: 400;
     padding: 0 .7rem;
-    /* width: 20rem; */
 }
 
 .Our p {
@@ -1109,7 +1042,6 @@ footer ul {
     list-style: none;
     margin-top: -1rem;
 }
-
 
 footer li {
     padding: .8rem 4rem;
