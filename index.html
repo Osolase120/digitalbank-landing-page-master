@@ -45,10 +45,7 @@
       <img src="./images/icon-hamburger.svg" alt="" class="openHamburger">
       <img src="./images/icon-close.svg" alt="" class="closeHamburger">
     </div>
-
-    <!-- <div class="firstBtn">
-      <button type="button">Request Invite</button>
-    </div> -->
+    
   </header>
 
   <main>
@@ -56,10 +53,6 @@
     <section class="firstSection">
 
       <div class="backGround">
-      <!-- <picture>
-        <source media="(min-width: 1440px)" srcset="images\bg-intro-desktop.svg">
-        <img src="./images/bg-intro-mobile.svg" alt="">
-      </picture> -->
 
       <div class="img-child">
       <img src="./images/image-mockups.png" alt="" id="mockUps" class="mockups">
@@ -126,8 +119,6 @@
     </section>
 
     <section class="thirdSection">
-
-      <div class="thirdParent">
       
       <h1>Latest Articles</h1>
 
@@ -197,8 +188,6 @@
 
       </div>
 
-      </div>
-
     </section>
 
   </main>
@@ -253,14 +242,12 @@
 const Menu = document.getElementById("Hamburger");
 const nav = document.getElementById("nav");
 const header = document.querySelector("header");
-// const pic = document.getElementById("mockUps");
 
 Menu.addEventListener("click", () => {
   Menu.classList.toggle("active");
   nav.classList.toggle("active");
   header.classList.toggle("menu-open");
   document.body.classList.toggle("menu-open");
-  // mockUps.style.display= "none"
 });
   </script>
 </body>
