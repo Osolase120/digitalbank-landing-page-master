@@ -1,0 +1,1148 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: hsl(0, 0%, 98%);
+    font-family: "Public Sans", sans-serif;
+    font-size: 18px;
+    height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: hsla(233, 26%, 24%, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    z-index: 5;
+  }
+
+header.menu-open ~ main::after {
+    content: "";
+  }
+
+body.menu-open::before {
+    opacity: 1;
+    visibility: visible;
+  }
+
+header {
+    position: relative;
+    top: 0;
+    background-color: hsl(0, 100%, 100%);
+    height: 4rem;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+header.menu-open ~ main .img-child {
+    visibility: hidden;
+}
+
+.logo {
+    position: relative;
+    padding: 1.2rem 1.2rem;
+}
+
+nav {
+    background-color: hsl(0, 100%, 100%);
+    border-radius: 6px;
+    display: none;
+    justify-content: center;
+    position: relative;
+    top: .8rem;
+    left: 1rem;
+    height: 17rem;
+    padding: 1.5rem 0;
+    width: 90%;
+    z-index: 10;
+}
+
+nav.active {
+    display: block;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    padding: .7rem 0;
+    text-align: center;
+}
+
+nav a {
+    color: hsl(233, 26%, 24%);
+    text-decoration: none;
+}
+
+.toggleMenu {
+    position: absolute;
+    top: 1.4rem;
+    right: 1.5rem;
+}
+
+.toggleMenu.active .openHamburger {
+    display: none;
+}
+
+.toggleMenu.active .closeHamburger {
+    display: block;
+}
+
+.closeHamburger {
+    position: absolute;
+    top: 0;
+    right: .1rem;
+    display: none;
+}
+
+.firstBtn {
+    display: none;
+    justify-content: center;
+    position: relative;
+    top: 21rem;
+}
+
+.firstBtn button {
+    background-color: hsl(136, 64%, 51%);
+    border: none;
+    border-radius: 20px;
+    color: hsl(0, 100%, 100%);
+    font-weight: 700;
+    height: 2.5rem;
+    width: 11rem;
+}
+
+.firstSection {
+    position: relative;
+    top: -6.8rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.backGround {
+    position: relative;
+    background-image: url(./images/bg-intro-mobile.svg);
+    background-position: 0 3rem;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    z-index: -1;
+}
+
+.backGround img {
+    position: relative;
+    top: -2rem;
+    width: 100%;
+}
+
+.Next {
+    position: relative;
+    top: 0;
+    z-index: 1;
+}
+
+.Next h1 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 300;
+    padding: 0 2rem;
+}
+
+.Next p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    padding: 1rem .6rem;
+}
+
+.Next button {
+    background: linear-gradient(hsl(136, 64%, 51%), hsl(192, 69%, 51%));
+    border: none;
+    border-radius: 25px;
+    color: hsl(0, 100%, 100%);
+    font-family: inherit;
+    font-weight: 700;
+    margin-top: .7rem;
+    height: 3rem;
+    width: 11rem;
+}
+
+.secondSection {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.Why h1 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 300;
+}
+
+.Why p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    padding: 1rem .6rem;
+}
+
+.secondAll { 
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+}
+
+.online {
+    position: relative;
+    top: 1rem;
+}
+
+.online h2 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+.online p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 2rem;
+    padding: 0 .7rem;
+}
+
+.Simple {
+    position: relative;
+    top: 1rem;
+}
+
+.Simple img {
+    margin-top: 3rem;
+}
+
+.Simple h2 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+.Simple p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 2rem;
+    padding: 0 .2rem;
+}
+
+.Fast {
+    position: relative;
+    top: 1rem;
+}
+
+.Fast img {
+    margin-top: 3rem;
+}
+
+.Fast h2 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+.Fast p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 2rem;
+    padding: 0 .2rem;
+}
+
+.Open {
+    position: relative;
+    top: 1rem;
+}
+
+.Open img {
+    margin-top: 3rem;
+}
+
+.Open h2 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+.Open p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 2rem;
+    padding: 0 .2rem;
+}
+
+.thirdSection {
+    position: relative;   
+    top: 3rem;
+    background-color: hsl(0, 0%, 98%);
+    width: 100%;
+}
+
+.thirdSection h1 {
+    position: relative;
+    top: 4rem;
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    /* padding: 3rem 0; */
+    text-align: center;
+}
+
+.thirdAll {
+    /* background-color: hsl(0, 0%, 98%); */
+    display: flex;   
+    flex-direction: column;
+    margin-top: 1rem;
+    padding: 4rem .8rem;
+    width: 100%;
+}
+
+.thirdAll img {
+    position: relative;
+    /* top: -1rem; */
+    /* left: .9rem; */
+    padding: 0;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    /* margin-top: 1rem; */
+    width: 100%;
+}
+
+.Receive {
+    position: relative;
+    padding: 1rem 0;
+}
+
+.receiveParent {
+    background-color: hsl(0, 100%, 100%);
+    margin-top: -1.2rem;
+    padding: 1rem 0;
+}
+
+.Receive h6 {
+    color: hsl(233, 8%, 62%);
+    font-weight: 300;
+    padding: 1rem 2rem;
+}
+
+.Receive h4 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 2rem;
+}
+
+.Receive p {
+    color: hsl(233, 8%, 62%);
+    font-size: 17px;
+    padding: .6rem 2rem;
+}
+
+.Treat {
+    position: relative;
+    margin-top:1rem;
+    padding: 1rem 0;
+}
+
+.treatParent {
+    background-color: hsl(0, 100%, 100%);
+    margin-top: -1.2rem;
+    padding: 1rem 0;
+}
+
+.Treat h6 {
+    color: hsl(233, 8%, 62%);
+    font-weight: 300;
+    padding: 1rem 2rem;
+}
+
+.Treat h4 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 2rem;
+}
+
+.Treat p {
+    color: hsl(233, 8%, 62%);
+    font-size: 17px;
+    padding: .6rem 2rem;
+}
+
+.Take {
+    position: relative;
+    margin-top:1rem;
+    padding: 1rem 0;
+}
+
+.takeParent {
+    background-color: hsl(0, 100%, 100%);
+    margin-top: -1.2rem;
+    padding: 1rem 0;
+}
+
+.Take h6 {
+    color: hsl(233, 8%, 62%);
+    font-weight: 300;
+    padding: 1rem 2rem;
+}
+
+.Take h4 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 2rem;
+}
+
+.Take p {
+    color: hsl(233, 8%, 62%);
+    font-size: 17px;
+    padding: .6rem 2rem;
+}
+
+.Our {
+    position: relative;
+    margin-top:1rem;
+    padding: 1rem 0;
+}
+
+.ourParent {
+    background-color: hsl(0, 100%, 100%);
+    margin-top: -1.2rem;
+    padding: 1rem 0;
+}
+
+.Our h6 {
+    color: hsl(233, 8%, 62%);
+    font-weight: 300;
+    padding: 1rem 2rem;
+}
+
+.Our h4 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 2rem;
+}
+
+.Our p {
+    color: hsl(233, 8%, 62%);
+    font-size: 17px;
+    padding: .6rem 2rem;
+}
+
+footer {
+    background-color: hsl(233, 26%, 24%);
+    position: relative;
+    top: 2rem;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.iconGroup {
+    display: flex;
+    justify-content: center;
+    padding: 2.5rem 0;
+    gap: 1rem;
+    width: 100%;
+}
+
+footer ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+footer li {
+    padding: .5rem 0;
+}
+
+footer a {
+    color: hsl(0, 100%, 100%);
+    text-decoration: none;
+}
+
+footer button {
+    background: linear-gradient(hsl(136, 64%, 51%), hsl(192, 69%, 51%));
+    border: none;
+    border-radius: 25px;
+    color: hsl(0, 100%, 100%);
+    font-family: inherit;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    height: 3rem;
+    width: 12rem;
+}
+
+.copyRight {
+    color: hsl(233, 8%, 62%);
+    margin-top: 2rem;
+}
+
+@media screen and (max-width: 375px) {
+
+/* body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    z-index: 5;
+  }
+
+    header.menu-open ~ main::after {
+    content: "";
+  }
+
+  body.menu-open::before {
+    opacity: 1;
+    visibility: visible;
+  } */
+
+/* nav {
+    z-index: 10;
+  } */
+
+  /* header {
+    position: relative;
+    z-index: 10;
+  }
+
+header.menu-open ~ main .img-child {
+    visibility: hidden;
+} */
+
+/* header.menu-open ~ main .backGround {
+    background-image: url("./images/bg-intro-mobile.svg");
+    background-size: cover;
+    background-position: center;
+  } */
+
+.backGround {
+    background-position: 0 4rem;
+}
+    
+.backGround img {
+    top: -1.5rem;
+}
+
+.Next p {
+    font-size: 16px;
+}
+
+.online p {
+    font-size: 16px;
+    padding: 0 .6rem;
+}
+
+.Simple p {
+    font-size: 16px;
+}
+
+.Fast p {
+    font-size: 16px;
+}
+
+.Open p {
+    font-size: 16px;
+}
+
+.Receive h6 {
+    padding: 1rem 1rem;
+}
+
+.Receive h4 {
+    padding: 0 1rem;
+}
+
+.Receive p {
+    padding: .6rem 1rem;
+}
+
+.Treat h6 {
+    padding: 1rem .9rem;
+}
+
+.Treat h4 {
+    padding: 0 .9rem;
+}
+
+.Treat p {
+    padding: .6rem .9rem;
+}
+
+
+.Take h6 {
+    padding: 1rem .9rem;
+}
+
+.Take h4 {
+    padding: 0 .9rem;
+}
+
+.Take p {
+    padding: .6rem .9rem;
+}
+
+.Our h6 {
+    padding: 1rem 1rem;
+}
+
+.Our h4 {
+    padding: 0 1rem;
+}
+
+.Our p {
+    padding: .6rem 1rem;
+}
+
+}
+
+@media screen and (min-width: 1440px) {
+    
+header {
+    position: relative;
+    top: 0;
+    background-color: hsl(0, 100%, 100%);
+    height: 4rem;
+    z-index: 1;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.logo {
+    position: relative;
+    left: 12rem;
+    padding: 1.2rem 0;
+    z-index: 1;
+}
+
+
+nav {
+    background-color: hsl(0, 100%, 100%);
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 0;
+    left: 0;
+    height: 4rem;
+    margin-left: 10rem;
+    padding: .8rem 0;
+    width: 100%;
+}
+
+nav.active {
+    display: flex;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 2rem;
+    width: 62%;
+}
+
+nav li {
+    padding: .3rem 0;
+    text-align: center;
+}
+
+nav a {
+    color: hsl(233, 26%, 24%);
+    text-decoration: none;
+}
+
+nav a:hover {
+    cursor: pointer;
+    text-decoration: 2px solid hsl(136, 64%, 51%) underline;
+}
+
+.toggleMenu {
+    display: none;
+}
+
+.firstBtn {
+    display: block;
+    justify-content: center;
+    position: relative;
+    top: -6px;
+}
+
+.firstBtn button:hover {
+    /* background-color: hsl(220, 16%, 96%); */
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.firstSection {
+    position: relative;
+    top: 0;
+    text-align: start;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    z-index: 1;
+}
+
+.backGround {
+    position: relative;
+    background-image: url(./images/bg-intro-desktop.svg);
+    background-position: 5rem -9rem;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    z-index: -1;
+    overflow-x: auto;
+}
+
+.backGround img {
+    position: relative;
+    top: -6.3rem;
+    /* left: 5rem; */
+    /* right: -20rem; */
+    margin-left: 12rem;
+    width: 70%;
+}
+
+.img-child {
+    display: flex;
+    justify-content: flex-end;
+    overflow-x: hidden;
+}
+
+.mockups {
+    position: relative;
+    left:6rem;
+    overflow-x: hidden;
+}
+
+.Next {
+    position: relative;
+    top: 4rem;
+    left: 0;
+    padding: 0 7rem;
+    width: 50rem;
+    z-index: 1;
+}
+
+.Next h1 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 300;
+    padding: 0 5rem;
+}
+
+.Next p {
+    position: relative;
+    left: 2.6rem;
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 18px;
+    padding: 1rem 39px;
+}
+
+.Next button {
+    position: relative;
+    left: 5rem;
+    background: linear-gradient(hsl(136, 64%, 51%), hsl(192, 69%, 51%));
+    border: none;
+    border-radius: 25px;
+    color: hsl(0, 100%, 100%);
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 700;
+    margin-top: .7rem;
+    height: 3rem;
+    width: 11rem;
+}
+
+.secondSection {
+    background-color: hsl(220, 16%, 96%);
+    position: relative;
+    top: -15rem;
+    /* left: 7rem; */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: start;
+    padding: 5rem 12rem;
+}
+
+.Why h1 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 300;
+}
+
+.Why p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.5;
+    padding: 1.5rem .2rem;
+    width: 40rem;
+}
+
+.secondAll { 
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.online {
+    position: relative;
+    top: 1rem;
+}
+
+.online h2 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+.online p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 2rem;
+    margin-left: -15px;
+    padding: 0 1rem;
+    width: 18rem;
+}
+
+.Simple {
+    position: relative;
+    top: -2rem;
+}
+
+.Simple img {
+    margin-top: 3rem;
+}
+
+.Simple h2 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+.Simple p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 2rem;
+    padding: 0 .2rem;
+    width: 17rem;
+}
+
+.Fast {
+    position: relative;
+    top: -2rem;
+}
+
+.Fast img {
+    margin-top: 3rem;
+}
+
+.Fast h2 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+.Fast p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 2rem;
+    padding: 0 .2rem;
+    width: 18rem;
+}
+
+.Open {
+    position: relative;
+    top: -2rem;
+}
+
+.Open img {
+    margin-top: 3rem;
+}
+
+.Open h2 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+.Open p {
+    color: hsl(233, 8%, 62%);
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 2rem;
+    padding: 0 .2rem;
+    width: 18rem;
+}
+
+.thirdSection {
+    position: relative;   
+    top: -15rem;
+    background-color: hsl(0, 0%, 98%);
+    width: 100%;
+}
+
+.thirdSection h1 {
+    position: relative;
+    /* top: 4rem; */
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 11rem;
+    text-align: start;
+}
+
+.thirdAll {
+    /* background-color: hsl(0, 0%, 98%); */
+    display: flex;   
+    flex-direction: row;
+    /* gap: 1rem; */
+    margin-top: 1rem;
+    margin-left: 4rem;
+    padding: 6rem;
+    width: 95%;
+}
+
+.thirdAll img {
+    position: relative;
+    top: 0;
+    /* left: .9rem; */
+    padding: 0;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    /* margin-top: 1rem; */
+    height: 50%;
+    width: 100%;
+}
+
+.Receive {
+    position: relative;
+    top: 0;
+    padding: 1rem;
+}
+
+.receiveParent {
+    background-color: hsl(0, 100%, 100%);
+    margin-top: -1.2rem;
+    padding: 1rem 0;
+    /* width: 100%; */
+}
+
+.Receive h6 {
+    color: hsl(233, 8%, 62%);
+    font-weight: 300;
+    padding: 1rem .6rem;
+}
+
+.Receive h4 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 .6rem;
+    /* width: 15rem; */
+}
+
+.Receive p {
+    /* background-color: hsl(0, 100%, 100%); */
+    color: hsl(233, 8%, 62%);
+    font-size: 16px;
+    padding: .6rem .6rem;
+    /* width: 100%; */
+}
+
+.Treat {
+    /* background-color: hsl(0, 100%, 100%); */
+    position: relative;
+    top: 0;
+    margin-top: 0;
+    padding: 1rem;
+}
+
+.treatParent {
+    background-color: hsl(0, 100%, 100%);
+    margin-top: -1.2rem;
+    padding: 1rem 0;
+    /* width: 100%; */
+}
+
+.Treat h6 {
+    color: hsl(233, 8%, 62%);
+    font-weight: 300;
+    padding: 1rem .6rem;
+}
+
+.Treat h4 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 .6rem;
+}
+
+.Treat p {
+    color: hsl(233, 8%, 62%);
+    font-size: 16px;
+    padding: .6rem .6rem;
+    /* width: 100%; */
+}
+
+.Take {
+    /* background-color: hsl(0, 100%, 100%); */
+    position: relative;
+    top: 0;
+    margin-top: 0;
+    padding: 1rem;
+}
+
+.takeParent {
+    background-color: hsl(0, 100%, 100%);
+    margin-top: -1.2rem;
+    padding: 1rem 0;
+    /* width: 100%; */
+}
+
+.Take h6 {
+    color: hsl(233, 8%, 62%);
+    font-weight: 300;
+    padding: 1rem .4rem;
+}
+
+.Take h4 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 .4rem;
+    /* width: 19rem; */
+}
+
+.Take p {
+    color: hsl(233, 8%, 62%);
+    font-size: 16px;
+    padding: .6rem .1rem;
+    width: 100%;
+}
+
+.Our {
+    /* background-color: hsl(0, 100%, 100%); */
+    position: relative;
+    top: 0;
+    margin-top: 0;
+    padding: 1rem;
+}
+
+.ourParent {
+    background-color: hsl(0, 100%, 100%);
+    margin-top: -1.2rem;
+    padding: 1rem 0;
+    /* width: 100%; */
+}
+
+.Our h6 {
+    color: hsl(233, 8%, 62%);
+    font-weight: 300;
+    padding: 1rem .7em;
+}
+
+.Our h4 {
+    color: hsl(233, 26%, 24%);
+    font-weight: 400;
+    padding: 0 .7rem;
+    /* width: 20rem; */
+}
+
+.Our p {
+    color: hsl(233, 8%, 62%);
+    font-size: 17px;
+    padding: .6rem .7rem;
+    width: 100%;
+}
+
+.thirdSection h4:hover {
+    color: hsl(192, 69%, 51%);
+    cursor: pointer;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    background-color: hsl(233, 26%, 24%);
+    position: relative;
+    top: -15rem;
+    height: 10rem;
+    padding: 3rem 1.5rem;
+    text-align: center;
+}
+
+.iconGroup {
+    display: flex;
+    justify-content: center;
+    padding: 4rem 0;
+    gap: .9rem;
+    margin-left: .5rem;
+    width: 100%;
+}
+
+footer ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style: none;
+    margin-top: -1rem;
+}
+
+
+footer li {
+    padding: .8rem 4rem;
+}
+
+footer a {
+    color: hsl(0, 100%, 100%);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: hsl(192, 69%, 51%);
+    cursor: pointer;
+}
+
+footer button {
+    background: linear-gradient(hsl(136, 64%, 51%), hsl(192, 69%, 51%));
+    border: none;
+    border-radius: 25px;
+    color: hsl(0, 100%, 100%);
+    font-family: inherit;
+    font-weight: 700;
+    margin-top: -13px;
+    height: 3rem;
+    width: 12rem;
+}
+
+footer button:hover {
+    cursor: pointer;
+}
+
+.attribution {
+    display: flex;
+    justify-content: center;
+}
+}
